@@ -478,6 +478,15 @@
     text-decoration: none; transition: gap 0.3s, color 0.3s;
   }
   .project-link:hover { gap: 14px; color: var(--gold-light); }
+  .project-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Membuat gambar memenuhi kotak tanpa merusak rasio (tidak gepeng) */
+  border-radius: 8px; /* Opsional: Jika ingin ujung gambar sedikit melengkung */
+}
+
+/* Jika sebelumnya class project-thumb-icon menggunakan flexbox untuk memusatkan emoji, 
+kamu bisa menyesuaikannya atau menghapus padding/margin yang tidak perlu agar gambar pas */
 
   /* ─── CONTACT ─── */
   #contact { }
@@ -800,72 +809,26 @@
   <div class="section-container">
     <p class="section-label reveal">Portofolio</p>
     <h2 class="section-title reveal reveal-delay-1">Islands<br>of Wonder</h2>
-    
-      <div class="project-card reveal reveal-delay-1">
-  <div class="project-thumb">
-    <div class="project-thumb-bg" style="background: linear-gradient(135deg, #0a1f3d, #0d3b6e, #1a1040);"></div>
-    <div class="project-thumb-icon">🌙</div>
-  </div>
-  <div class="project-body">
-    <p class="project-tag">Nothing Project</p>
-    <h3 class="project-title">Project — No</h3>
-    <p class="project-desc">Nothing Project</p>
-    <a href="https://github.com/username/repo-kamu" target="_blank" rel="noopener noreferrer" class="project-link">
-      Look Project
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-  </div>
-</div>
-
-<div class="project-card reveal reveal-delay-2">
-  <div class="project-thumb">
-    <div class="project-thumb-bg" style="background: linear-gradient(135deg, #1a3a2a, #0d5040, #0a2030);"></div>
-    <div class="project-thumb-icon">🌿</div>
-  </div>
-  <div class="project-body">
-    <p class="project-tag">Nothing Project</p>
-    <h3 class="project-title">No - Project</h3>
-    <p class="project-desc">No Format</p>
-    <a href="https://github.com/username/repo-kamu" target="_blank" rel="noopener noreferrer" class="project-link">
-      Lihat Proyek
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-  </div>
-</div>
-
-<div class="project-card reveal">
-  <div class="project-thumb">
-    <div class="project-thumb-bg" style="background: linear-gradient(135deg, #2a1a40, #4a1a6a, #1a0a30);"></div>
-    <div class="project-thumb-icon">🔮</div>
-  </div>
-  <div class="project-body">
-    <p class="project-tag">Creative Coding</p>
-    <h3 class="project-title">Book — Darunnajah Library</h3>
-    <p class="project-desc">Visual Library from darunnajah</p>
-    <a href="https://github.com/username/repo-kamu" target="_blank" rel="noopener noreferrer" class="project-link">
-      Lihat Proyek
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-  </div>
-</div>
-
-<a href="https://github.com/Nevanda12/Nevanda-Portofolio"
+<a href="https://github.com/lalasuhai3115-aaly/apoteksuhai"
    target="_blank"
    rel="noopener noreferrer"
    class="project-card reveal reveal-delay-1">
 
   <div class="project-thumb">
     <div class="project-thumb-bg" style="background: linear-gradient(135deg, #3a1a0a, #6a3a0a, #2a1a0a);"></div>
-    <div class="project-thumb-icon">⚡</div>
+    
+    <div class="project-thumb-icon">
+      <img src="assets/apotek2.png" alt="Flux Dashboard Analytics" class="project-img">
+    </div>
   </div>
 
   <div class="project-body">
-    <p class="project-tag">SaaS Platform</p>
-    <h3 class="project-title">Flux — Dashboard Analytics</h3>
-    <p class="project-desc">Nothing again lah</p>
+    <p class="project-tag">HEALTHCARE SOFTWARE</p>
+    <h3 class="project-title">NEXAPHARM — INTEGRATED PHARMACY MANAGEMENT SYSTEM</h3>
+    <p class="project-desc">A comprehensive platform designed to streamline prescription workflows, track real-time medicine inventory, and optimize daily pharmaceutical operations with high efficiency and data accuracy.</p>
 
     <span class="project-link">
-      Lihat Proyek
+      VIEW PROJECT
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
            stroke="currentColor" stroke-width="2">
         <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -873,6 +836,37 @@
     </span>
   </div>
 </a>
+
+<a href="https://github.com/lalasuhai3115-aaly/perpustakaan.git"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="project-card reveal reveal-delay-1">
+
+  <div class="project-thumb">
+    <div class="project-thumb-bg" style="background: linear-gradient(135deg, #3a1a0a, #6a3a0a, #2a1a0a);"></div>
+    
+    <div class="project-thumb-icon">
+      <img src="assets/buku2.png" alt="Flux Dashboard Analytics" class="project-img">
+    </div>
+  </div>
+
+  <div class="project-body">
+    <p class="project-tag">INFORMATION SYSTEM</p>
+    <h3 class="project-title">OMNILIB — ARCHIVE & KNOWLEDGE MANAGEMENT PLATFORM</h3>
+    <p class="project-desc">A data-driven dashboard optimized for tracking visitor analytics, evaluating book circulation trends, and managing complex inventory audits to improve operational library efficiency.</p>
+
+    <span class="project-link">
+      VIEW PROJECT
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2">
+        <path d="M5 12h14M12 5l7 7-7 7"/>
+      </svg>
+    </span>
+  </div>
+</a>   
+
+
+
 </section>
 
 <div class="divider"></div>
@@ -908,7 +902,7 @@
 </a>
         </div>
       </div>
-      <form id="contactForm" action="https://formspree.io/f/mwvnpzjr" method="POST">
+      <form id="contactForm" action="https://formspree.io/f/mvzjdgdr" method="POST">
   <div class="contact-form">
     <div class="form-group">
       <label class="form-label">Name</label>
